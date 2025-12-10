@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Payroll System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Employee Payroll System</h1>
+        <p>This is a static frontend UI mockup for your JDBC-based Payroll project.</p>
+
+        <section class="card">
+            <h2>Add Employee (Concept UI)</h2>
+            <form>
+                <label>Name</label>
+                <input type="text" placeholder="Employee Name" />
+
+                <label>Email (Gmail)</label>
+                <input type="email" placeholder="example@gmail.com" />
+
+                <label>Phone</label>
+                <input type="text" placeholder="10-digit number" />
+
+                <label>Location</label>
+                <input type="text" placeholder="City / Area" />
+
+                <label>Role</label>
+                <select>
+                    <option>Backend Developer</option>
+                    <option>Frontend Developer</option>
+                    <option>Full-Stack Developer</option>
+                </select>
+
+                <label>Experience Level</label>
+                <select>
+                    <option>JUNIOR</option>
+                    <option>EXPERIENCED</option>
+                </select>
+
+                <label>Basic Salary (LPA)</label>
+                <input type="number" step="0.1" />
+
+                <label>HRA</label>
+                <input type="number" step="0.1" />
+
+                <label>DA</label>
+                <input type="number" step="0.1" />
+
+                <label>Deductions</label>
+                <input type="number" step="0.1" />
+
+                <button type="button" onclick="showAlert()">Submit (Demo Only)</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Note</h2>
+            <p>
+                This HTML/CSS/JS is not connected to the Java backend. 
+                The real logic (JDBC, MySQL, Payslip, Email) runs in the console via <code>Main.java</code>.
+            </p>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
